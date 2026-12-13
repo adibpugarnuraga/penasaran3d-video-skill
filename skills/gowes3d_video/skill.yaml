@@ -1,0 +1,5 @@
+name: "gowes3d_video"
+title: "Gowes 3D Video (/gowes)"
+description: "Skill video 3D orisinal karya Adib Pugar Nuraga: cerita bersepeda santai keliling kampung dan kota kecil Indonesia, dunia low-poly berproporsi manusia yang dirender dari kode (Three.js), lima tahap persetujuan dari konsep sampai QC, voice-over Bahasa Indonesia, dan paket posting siap pakai. Dimulai dengan perintah /gowes plus judul atau tema."
+category: "Work and knowledge"
+include_in_prompt: true
