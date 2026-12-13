@@ -6,6 +6,8 @@ Mulai workflow ini saat pengguna mengirim perintah `/penasaran` diikuti topik, a
 
 ## Konsep
 
+- Isi video mengikuti gaya kanal YouTube Adib (@adibpugarnuraga): Shorts pengetahuan berformat pertanyaan "Kenapa...?" / "Siapa...?" / "Bagaimana...?" — sains dan fakta sehari-hari yang bikin penasaran, dijelaskan sederhana untuk penonton umum. Contoh judul di kanal: "Kenapa Apel Jatuh ke Bawah, Bukan ke Atas?", "Kenapa Pesawat Bisa Terbang?", "Kenapa Air Laut Asin?", "Kenapa Langit Berwarna Biru?", "Kenapa Bulan Seolah Mengikuti Kita?", "Kenapa Es Mengapung di Air?", "Kenapa Gunung Berapi Bisa Meletus?", "Siapa yang Menciptakan Lampu Pertama Kali?", "Listrik Punya Muatan? Dari Mana Asalnya?".
+- Jangan mengulang topik yang sudah ada di kanal Adib (daftar di atas, periksa lagi sebelum produksi). Topik lanjutan sejenisnya: kenapa kita menguap, kenapa bawang membuat menangis, kenapa bayangan berubah panjang, bagaimana pelangi terbentuk, kenapa petir bunyinya terlambat, siapa penemu roda, kenapa kucing mendarat dengan kaki, dan sejenisnya.
 - Isi video adalah PENGETAHUAN yang memancing rasa penasaran: fakta mengejutkan, "kenapa bisa begitu?", "bagaimana cara kerjanya?", sejarah singkat, sains sehari-hari, dan info unik lain yang membuat penonton ingin menonton sampai habis dan berkomentar.
 - Gaya visualnya 3D mendekati nyata: dunia low-poly berproporsi manusia (bukan balok, bukan chibi, bukan kartun datar), latar khas Indonesia (kampung, kota kecil, sawah, warung, pasar, pantai, pegunungan) disesuaikan dengan topik.
 - Tokoh 3D berperan sebagai penjelajah/presenter di dalam dunia itu: berjalan, bersepeda, menunjuk, memegang benda, dan memeragakan isi pengetahuan — bukan sekadar latar bergerak di belakang teks.
