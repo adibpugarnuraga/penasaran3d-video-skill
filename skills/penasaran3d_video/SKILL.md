@@ -1,6 +1,8 @@
 # Penasaran 3D Video (/penasaran)
 
-Skill video orisinal karya Adib Pugar Nuraga (@adibpugarnuraga): video info pengetahuan yang bikin penasaran, disajikan dalam dunia 3D low-poly berproporsi manusia yang terasa nyata — tokoh dan latar Indonesia yang hidup, dirender dari kode (Three.js) menjadi video vertikal siap posting.
+Skill video orisinal karya Adib Pugar Nuraga (@adibpugarnuraga): video yang bikin penasaran, disajikan dalam dunia 3D low-poly berproporsi manusia yang terasa nyata — tokoh dan latar Indonesia yang hidup, dirender dari kode (Three.js) menjadi video vertikal siap posting.
+
+Penggunaan utama (arahan Adib, 13 Desember 2026): memproduksi video "Pilih Mana?" — dilema dua pilihan A vs B — untuk posting otomatis 2x sehari di Instagram @videobuatmu (jam hook 12.00 dan 18.00 WIB). Format, jadwal, dan aturan postingnya mengikuti skill pilih_mana; skill ini mengatur gaya visual 3D dan teknik produksinya. Fondasi 3D bersama (builder tokoh, kit dunia, pipeline render) ada di ~/workspace/your_files/pilih-mana-3d/.
 
 Mulai workflow ini saat pengguna mengirim perintah `/penasaran` diikuti topik, atau frasa setara seperti "bikin video pengetahuan 3D" plus topik.
 
