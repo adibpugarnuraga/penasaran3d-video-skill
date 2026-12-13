@@ -1,8 +1,8 @@
-# Video Pengetahuan 3D (/tahu3d)
+# Penasaran 3D Video (/penasaran)
 
 Skill video orisinal karya Adib Pugar Nuraga (@adibpugarnuraga): video info pengetahuan yang bikin penasaran, disajikan dalam dunia 3D low-poly berproporsi manusia yang terasa nyata — tokoh dan latar Indonesia yang hidup, dirender dari kode (Three.js) menjadi video vertikal siap posting.
 
-Mulai workflow ini saat pengguna mengirim perintah `/tahu3d` diikuti topik, atau frasa setara seperti "bikin video pengetahuan 3D" plus topik.
+Mulai workflow ini saat pengguna mengirim perintah `/penasaran` diikuti topik, atau frasa setara seperti "bikin video pengetahuan 3D" plus topik.
 
 ## Konsep
 
