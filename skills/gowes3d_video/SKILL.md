@@ -1,31 +1,42 @@
-# Gowes 3D Video (/gowes)
+# Video Pengetahuan 3D (/tahu3d)
 
-Skill video 3D orisinal karya Adib Pugar Nuraga (@adibpugarnuraga): cerita bersepeda santai keliling kampung dan kota kecil Indonesia, dirender dari kode (Three.js) menjadi video vertikal siap posting.
+Skill video orisinal karya Adib Pugar Nuraga (@adibpugarnuraga): video info pengetahuan yang bikin penasaran, disajikan dalam dunia 3D low-poly berproporsi manusia yang terasa nyata — tokoh dan latar Indonesia yang hidup, dirender dari kode (Three.js) menjadi video vertikal siap posting.
 
-Mulai workflow ini saat pengguna mengirim perintah `/gowes` diikuti judul/tema, atau frasa setara seperti "bikin video gowes" plus tema.
+Mulai workflow ini saat pengguna mengirim perintah `/tahu3d` diikuti topik, atau frasa setara seperti "bikin video pengetahuan 3D" plus topik.
 
-## Prinsip dasar
+## Konsep
 
-- Dunia 3D low-poly berproporsi manusia (bukan balok, bukan chibi): pengendara sepeda dengan anggota tubuh membulat, rambut, pakaian, dan aksesori yang terbaca jelas.
-- Latar khas Indonesia: gang kampung, jalan utama kota kecil, sawah berpetak, warung, rumah genteng, pohon kelapa, pagar bambu, tiang listrik, dan pantai sebagai tujuan akhir rute bila cerita menghendaki.
-- Suasana diutamakan daripada fotorealisme: cahaya siang hangat untuk rute kampung/sawah, sore keemasan untuk pantai, cuaca dinamis (awan bergerak, hujan ringan) bila mendukung cerita.
+- Isi video adalah PENGETAHUAN yang memancing rasa penasaran: fakta mengejutkan, "kenapa bisa begitu?", "bagaimana cara kerjanya?", sejarah singkat, sains sehari-hari, dan info unik lain yang membuat penonton ingin menonton sampai habis dan berkomentar.
+- Gaya visualnya 3D mendekati nyata: dunia low-poly berproporsi manusia (bukan balok, bukan chibi, bukan kartun datar), latar khas Indonesia (kampung, kota kecil, sawah, warung, pasar, pantai, pegunungan) disesuaikan dengan topik.
+- Tokoh 3D berperan sebagai penjelajah/presenter di dalam dunia itu: berjalan, bersepeda, menunjuk, memegang benda, dan memeragakan isi pengetahuan — bukan sekadar latar bergerak di belakang teks.
+- Sepeda/onthel boleh muncul sebagai elemen adegan bila cocok dengan topik, tapi BUKAN tema wajib. Tema mengikuti topik pengetahuan hari itu.
 - Semua aset dibangun dari kode sendiri. Jangan memakai logo merek, aset game, tekstur, atau suara berhak cipta milik pihak lain.
 - Kredit pembuat di video: logo Instagram + "@adibpugarnuraga" kecil di pojok kiri atas sepanjang video.
 
+## Struktur cerita pengetahuan
+
+1. **Hook penasaran (0-3 detik):** pertanyaan atau fakta mengejutkan yang membuka rasa ingin tahu, ditampilkan sebagai teks besar dan diucapkan narator.
+2. **Masalah/pertanyaan:** kenapa hal itu bisa terjadi, dengan contoh konkret yang dekat dengan kehidupan penonton.
+3. **Penjelasan bertahap:** isi pengetahuan dipecah jadi langkah-langkah kecil, tiap langkah diperagakan tokoh/benda 3D di layar, bukan hanya diceritakan.
+4. **Fakta penutup yang mengejutkan:** satu info tambahan yang membuat penonton merasa "baru tahu".
+5. **Ajakan komentar:** pertanyaan penutup yang mengundang penonton menjawab/berdebat dengan sopan di komentar.
+
+Fakta yang disampaikan harus benar. Periksa klaim pengetahuan sebelum produksi; bila ragu, sederhanakan jadi pernyataan yang aman atau ganti topiknya. Jangan mengarang angka, tanggal, atau kutipan.
+
 ## Lima tahap persetujuan
 
-Produksi berjalan dalam lima tahap berurutan. Setiap tahap dipresentasikan dulu dan menunggu persetujuan pengguna (SETUJU / REVISI / ULANGI) sebelum tahap berikutnya dimulai. Pekerjaan tahap berikutnya tidak boleh dimulai sebelum tahap berjalan disetujui. REVISI/ULANGI mempresentasikan ulang tahap yang sama, bukan melompat ke tahap berikutnya.
+Produksi berjalan dalam lima tahap berurutan. Setiap tahap dipresentasikan dulu dan menunggu persetujuan pengguna (SETUJU / REVISI / ULANGI) sebelum tahap berikutnya dimulai. Pekerjaan tahap berikutnya tidak boleh dimulai sebelum tahap berjalan disetujui.
 
-### Tahap 1 — Konsep & Cerita
-- Checklist intake singkat: judul, tema/hook, durasi target, format (default vertikal 9:16 1080x1920), gaya narasi (narasi orang ketiga, dialog, atau campuran), dan tujuan posting.
-- Konsep cerita, hook pembuka 3 detik pertama, dan akhir cerita disepakati di tahap ini.
+### Tahap 1 — Topik & Hook
+- Checklist intake singkat: topik pengetahuan, hook pembuka, durasi target, format (default vertikal 9:16 1080x1920), gaya narasi, tujuan posting.
+- Fakta inti dan alur penjelasan disepakati di tahap ini, termasuk pemeriksaan kebenaran faktanya.
 
 ### Tahap 2 — Tokoh & Dunia
-- Builder tokoh utama dan tokoh pendukung dibuat dan diverifikasi lewat still frame: wajah, rambut, pakaian, sepeda (roda berjeruji, pedal berputar sinkron dengan kaki), dan aksesori terkunci identitasnya untuk seluruh video.
-- Kit dunia (rumah, warung, sawah, pohon, properti) dibangun dan dicek; daftar aset per video dicatat, semua aset harus ADA dan terverifikasi sebelum render penuh.
+- Builder tokoh presenter dan tokoh pendukung dibuat dan diverifikasi lewat still frame: wajah, rambut, pakaian, aksesori terkunci identitasnya untuk seluruh video.
+- Kit dunia dan properti sesuai topik (benda yang akan diperagakan, latar, papan/tulisan bila perlu) dibangun dan dicek; semua aset harus ADA dan terverifikasi sebelum render penuh.
 
 ### Tahap 3 — Storyboard
-- Tabel adegan per beat: kamera (sudut, lensa, cahaya), ekspresi tokoh, aksi, dan satu baris "kehidupan dunia" per beat (gerakan latar: daun bergoyang, asap dapur, awan berjalan, ayam lewat, dan sejenisnya).
+- Tabel adegan per beat: kamera (sudut, lensa, cahaya), aksi tokoh, teks kunci di layar, dan satu baris "kehidupan dunia" per beat (gerakan latar: daun bergoyang, awan berjalan, orang lewat, dan sejenisnya).
 - Dipresentasikan bersama gambar storyboard: satu still terverifikasi per adegan. Tidak ada render penuh sebelum tahap ini disetujui.
 
 ### Tahap 4 — Produksi
@@ -34,20 +45,21 @@ Produksi berjalan dalam lima tahap berurutan. Setiap tahap dipresentasikan dulu 
 - Spesifikasi produksi lengkap dipresentasikan sebelum render penuh dimulai.
 
 ### Tahap 5 — QC & Paket Posting
-- QC dibuktikan dari frame video final (awal, tengah, akhir): tokoh konsisten, sepeda dan pedal sinkron, teks/subtitle terbaca, kredit @adibpugarnuraga terlihat, tidak ada unsur yang bocor atau rusak.
+- QC dibuktikan dari frame video final (awal, tengah, akhir): tokoh konsisten, peragaan sesuai narasi, teks/subtitle terbaca, kredit @adibpugarnuraga terlihat, tidak ada unsur yang bocor atau rusak.
 - Paket posting diserahkan: file MP4 final, sampul, caption siap salin dengan hashtag sesuai tema.
 
 ## Teknik render
 
 - Adegan Three.js deterministik: fungsi `render(t)` menggambar frame pada waktu t, dijalankan di Chromium headless, frame dialirkan ke ffmpeg menjadi MP4 (H.264/AAC).
-- Jaga adegan tetap ringan: low-poly, gunakan InstancedMesh untuk elemen berulang (pagar, tanaman, genteng).
+- Pencahayaan hangat dan bayangan lembut agar dunia terasa nyata: satu cahaya utama plus pantulan cahaya pengisi, kabut jarak ringan untuk kedalaman.
+- Jaga adegan tetap ringan: low-poly, gunakan InstancedMesh untuk elemen berulang (pagar, tanaman, genteng, kerumunan jauh).
 - Render frame di disk home, jangan di /tmp; bersihkan frame sementara setelah encoding selesai.
 - Subtitle dibakar di video, kalimat kunci per adegan, progress bar tipis di bawah.
 
 ## Kehidupan dunia (wajib di setiap produksi)
 
 - Tokoh bernapas halus dan berkedip, tidak pernah sinkron antar tokoh; ada jeda reaksi kecil sebelum tokoh merespons kejadian.
-- Dunia bergerak sendiri: daun dan pohon bergoyang, asap/awan berjalan, air sawah berkilau, hewan kecil lewat di latar.
+- Dunia bergerak sendiri: daun dan pohon bergoyang, asap/awan berjalan, air berkilau, hewan/orang kecil lewat di latar.
 - Kamera terasa dipegang manusia: drift halus, bukan meluncur seperti robot; close-up tetap stabil agar terbaca.
 - Keadaan properti konsisten: benda yang berpindah/berkurang tetap begitu di adegan berikutnya.
 - Tidak ada 3 detik mati di luar jeda dramatis yang disengaja.
